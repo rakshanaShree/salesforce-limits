@@ -1,0 +1,17 @@
+{
+  "name": "salesforce-limits-extension",
+  "private": true,
+  "version": "1.1.1",
+  "description": "Chrome / Edge extension: every limit and license of the Salesforce org in your tab, with alerts and an email report",
+  "license": "MIT",
+  "author": "Rakshana",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test test/",
+    "icons": "node tools/make-icons.mjs",
+    "zip": "node tools/zip.mjs"
+  }
+}
