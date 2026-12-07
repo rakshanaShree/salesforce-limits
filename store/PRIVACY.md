@@ -1,6 +1,6 @@
 # Salesforce Limits — Privacy policy
 
-_Last updated: 1 December 2026 · Extension by Rakshana_
+_Last updated: 8 December 2026 · Extension by Rakshana_
 
 **In short: the extension has no server. Your data stays in your browser and in your own Salesforce org.**
 
@@ -31,4 +31,6 @@ _Last updated: 1 December 2026 · Extension by Rakshana_
 
 ## Contact
 
-Questions: open an issue with the developer, Rakshana, through the store listing's support link.
+Questions: open an issue at https://github.com/rakshanaShree/salesforce-limits/issues. To report a security problem privately, use that repository's Security tab (Report a vulnerability).
+
+The full source code is public: https://github.com/rakshanaShree/salesforce-limits

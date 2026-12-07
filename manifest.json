@@ -2,8 +2,9 @@
   "manifest_version": 3,
   "name": "Salesforce Limits",
   "short_name": "SF Limits",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "author": "Rakshana",
+  "homepage_url": "https://github.com/rakshanaShree/salesforce-limits",
   "description": "See every limit and license of the Salesforce org in this tab, get an alert when one is nearly full, and email the report.",
   "action": {
     "default_title": "Salesforce Limits of this org",
@@ -24,7 +25,12 @@
     "service_worker": "src/background.js",
     "type": "module"
   },
-  "permissions": ["cookies", "storage", "alarms", "notifications"],
+  "permissions": [
+    "cookies",
+    "storage",
+    "alarms",
+    "notifications"
+  ],
   "host_permissions": [
     "https://*.salesforce.com/*",
     "https://*.force.com/*",
